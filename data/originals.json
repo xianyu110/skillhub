@@ -1,0 +1,566 @@
+[
+  {
+    "slug": "launch-teaser-countdown",
+    "name": "Launch Teaser Countdown",
+    "nameZh": "新品倒计时预告片",
+    "category": "video",
+    "outputType": "video",
+    "tier": "pro",
+    "summary": "A 9-second launch teaser: 3-2-1 countdown, flash, letter-by-letter product reveal and a launch-date pill — in your brand colors, rendered locally.",
+    "summaryZh": "9 秒发布预告：3-2-1 倒计时、闪白、产品名逐字揭晓、发布日期胶囊，用你的品牌色本地渲染。",
+    "tags": [
+      "video",
+      "launch",
+      "teaser",
+      "hyperframes"
+    ],
+    "featured": true,
+    "preview": "https://media.skilloop.dev/v1/images/1791263941016_skh-launch-teaser-countdown-orbit-poster.webp",
+    "gallery": [
+      {
+        "kind": "video",
+        "src": "https://media.skilloop.dev/v1/videos/1791263936515_skh-launch-teaser-countdown-orbit.mp4",
+        "caption": "orbit"
+      },
+      {
+        "kind": "video",
+        "src": "https://media.skilloop.dev/v1/videos/1791263948582_skh-launch-teaser-countdown-pocketroast.mp4",
+        "caption": "pocketroast"
+      }
+    ],
+    "basedOn": null
+  },
+  {
+    "slug": "release-notes-reel",
+    "name": "Release Notes Reel",
+    "nameZh": "版本更新短片",
+    "category": "video",
+    "outputType": "video",
+    "tier": "pro",
+    "summary": "Turn a changelog into a 12-second \"What's new\" reel: version badge, three feature cards and a CTA end card.",
+    "summaryZh": "把更新日志变成 12 秒\"新功能\"短片：版本徽章、三张功能卡片、行动号召结尾。",
+    "tags": [
+      "video",
+      "changelog",
+      "release",
+      "hyperframes"
+    ],
+    "featured": true,
+    "preview": "https://media.skilloop.dev/v1/images/1791263947996_skh-release-notes-reel-driftboard-2-4-poster.webp",
+    "gallery": [
+      {
+        "kind": "video",
+        "src": "https://media.skilloop.dev/v1/videos/1791263944311_skh-release-notes-reel-driftboard-2-4.mp4",
+        "caption": "driftboard 2 4"
+      },
+      {
+        "kind": "video",
+        "src": "https://media.skilloop.dev/v1/videos/1791263949964_skh-release-notes-reel-lumen-notes-3-0.mp4",
+        "caption": "lumen notes 3 0"
+      }
+    ],
+    "basedOn": null
+  },
+  {
+    "slug": "kinetic-quote-card",
+    "name": "Kinetic Quote Card",
+    "nameZh": "动态金句卡",
+    "category": "video",
+    "outputType": "video",
+    "tier": "pro",
+    "summary": "A vertical 8-second quote video: words pop in one by one, the key word gets an animated underline, then the attribution slides in.",
+    "summaryZh": "竖版 8 秒金句视频：逐词弹出、关键词下划线动画、署名滑入。",
+    "tags": [
+      "video",
+      "quote",
+      "vertical",
+      "typography",
+      "hyperframes"
+    ],
+    "featured": false,
+    "preview": "https://media.skilloop.dev/v1/images/1791263935543_skh-kinetic-quote-card-customers-remember-poster.webp",
+    "gallery": [
+      {
+        "kind": "video",
+        "src": "https://media.skilloop.dev/v1/videos/1791263938936_skh-kinetic-quote-card-customers-remember.mp4",
+        "caption": "customers remember"
+      },
+      {
+        "kind": "video",
+        "src": "https://media.skilloop.dev/v1/videos/1791263943113_skh-kinetic-quote-card-ship-today.mp4",
+        "caption": "ship today"
+      }
+    ],
+    "basedOn": null
+  },
+  {
+    "slug": "stat-countup-reel",
+    "name": "Stat Count-up Reel",
+    "nameZh": "数据滚动战报",
+    "category": "video",
+    "outputType": "video",
+    "tier": "pro",
+    "summary": "Three numbers roll up like an odometer with progress bars — milestones, impact reports and year-in-review clips in 10 seconds.",
+    "summaryZh": "三个数字像里程表一样滚动上升并配进度条：里程碑、影响力报告、年度回顾，10 秒讲完。",
+    "tags": [
+      "video",
+      "data",
+      "milestone",
+      "hyperframes"
+    ],
+    "featured": false,
+    "preview": "https://media.skilloop.dev/v1/images/1791265427342_skh-stat-countup-reel-fernway-impact-poster.webp",
+    "gallery": [
+      {
+        "kind": "video",
+        "src": "https://media.skilloop.dev/v1/videos/1791265426416_skh-stat-countup-reel-fernway-impact.mp4",
+        "caption": "fernway impact"
+      },
+      {
+        "kind": "video",
+        "src": "https://media.skilloop.dev/v1/videos/1791265434869_skh-stat-countup-reel-orbit-year-one.mp4",
+        "caption": "orbit year one"
+      }
+    ],
+    "basedOn": null
+  },
+  {
+    "slug": "before-after-wipe",
+    "name": "Before / After Wipe",
+    "nameZh": "前后对比擦除视频",
+    "category": "video",
+    "outputType": "video",
+    "tier": "pro",
+    "summary": "A messy \"before\" screen is wiped away to reveal a clean \"after\" dashboard, then an outcome end card — a 10-second transformation demo.",
+    "summaryZh": "凌乱的\"之前\"画面被擦除，露出清爽的\"之后\"仪表盘，再接结果结尾卡：10 秒展示改变。",
+    "tags": [
+      "video",
+      "demo",
+      "before-after",
+      "saas",
+      "hyperframes"
+    ],
+    "featured": false,
+    "preview": "https://media.skilloop.dev/v1/images/1791263928663_skh-before-after-wipe-driftboard-poster.webp",
+    "gallery": [
+      {
+        "kind": "video",
+        "src": "https://media.skilloop.dev/v1/videos/1791263937363_skh-before-after-wipe-driftboard.mp4",
+        "caption": "driftboard"
+      },
+      {
+        "kind": "video",
+        "src": "https://media.skilloop.dev/v1/videos/1791263931087_skh-before-after-wipe-ledgerly.mp4",
+        "caption": "ledgerly"
+      }
+    ],
+    "basedOn": null
+  },
+  {
+    "slug": "brand-og-card",
+    "name": "Brand OG Card",
+    "nameZh": "品牌分享卡（OG 图）",
+    "category": "brand",
+    "outputType": "image",
+    "tier": "pro",
+    "summary": "On-brand Open Graph share cards: your headline, wordmark and colors with one visual idea, cropped to an exact 1200x630.",
+    "summaryZh": "符合品牌调性的 OG 分享卡：标题、字标、品牌色加一个视觉创意，精确裁成 1200x630。",
+    "tags": [
+      "image",
+      "og-image",
+      "brand",
+      "gpt-image"
+    ],
+    "featured": true,
+    "preview": "https://media.skilloop.dev/v1/images/1791263909552_skh-brand-og-card-driftboard.webp",
+    "gallery": [
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/images/1791263909552_skh-brand-og-card-driftboard.webp",
+        "caption": "driftboard"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/images/1791263913088_skh-brand-og-card-fernway-coffee.webp",
+        "caption": "fernway coffee"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/images/1791263913237_skh-brand-og-card-lumen-notes.webp",
+        "caption": "lumen notes"
+      }
+    ],
+    "basedOn": null
+  },
+  {
+    "slug": "mascot-article-cover",
+    "name": "Mascot Article Cover",
+    "nameZh": "IP 角色文章封面",
+    "category": "image",
+    "outputType": "image",
+    "tier": "pro",
+    "summary": "Article and newsletter covers that always feature the same mascot: a written character bible keeps every cover in the series on-model.",
+    "summaryZh": "每张文章 / 周刊封面都是同一个 IP 角色：用文字版\"角色设定\"保证整个系列不跑形。",
+    "tags": [
+      "image",
+      "cover",
+      "mascot",
+      "illustration",
+      "gpt-image"
+    ],
+    "featured": true,
+    "preview": "https://media.skilloop.dev/v1/images/1791263927008_skh-mascot-article-cover-ai-agents.webp",
+    "gallery": [
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/images/1791263927008_skh-mascot-article-cover-ai-agents.webp",
+        "caption": "ai agents"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/images/1791263931306_skh-mascot-article-cover-remote-work.webp",
+        "caption": "remote work"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/images/1791263926474_skh-mascot-article-cover-saving-money.webp",
+        "caption": "saving money"
+      }
+    ],
+    "basedOn": null
+  },
+  {
+    "slug": "dtc-product-hero",
+    "name": "DTC Product Hero",
+    "nameZh": "DTC 产品首屏主视觉",
+    "category": "ecommerce",
+    "outputType": "image",
+    "tier": "pro",
+    "summary": "Art-directed studio hero shots for landing pages and ads: lighting recipe, brand-colored set and clean space for the headline.",
+    "summaryZh": "为落地页与广告生成有艺术指导感的棚拍主视觉：灯光配方、品牌色布景、为标题留白。",
+    "tags": [
+      "image",
+      "ecommerce",
+      "hero",
+      "product",
+      "gpt-image"
+    ],
+    "featured": false,
+    "preview": "https://media.skilloop.dev/v1/images/1791263922324_skh-dtc-product-hero-aurora-kettle.webp",
+    "gallery": [
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/images/1791263922324_skh-dtc-product-hero-aurora-kettle.webp",
+        "caption": "aurora kettle"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/images/1791263925345_skh-dtc-product-hero-trailfin-bottle.webp",
+        "caption": "trailfin bottle"
+      }
+    ],
+    "basedOn": null
+  },
+  {
+    "slug": "carousel-slide-kit",
+    "name": "Carousel Slide Kit",
+    "nameZh": "轮播图文套件",
+    "category": "image",
+    "outputType": "image",
+    "tier": "pro",
+    "summary": "Turn a tip list or thread into a matching set of portrait carousel slides — one style lock shared by every slide.",
+    "summaryZh": "把干货清单或长帖变成风格统一的竖版轮播图：所有页共用同一份\"风格锁\"。",
+    "tags": [
+      "image",
+      "carousel",
+      "social",
+      "xiaohongshu",
+      "gpt-image"
+    ],
+    "featured": false,
+    "preview": "https://media.skilloop.dev/v1/images/1791263921260_skh-carousel-slide-kit-01.webp",
+    "gallery": [
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/images/1791263921260_skh-carousel-slide-kit-01.webp",
+        "caption": "01"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/images/1791263915058_skh-carousel-slide-kit-02.webp",
+        "caption": "02"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/images/1791263920303_skh-carousel-slide-kit-03.webp",
+        "caption": "03"
+      }
+    ],
+    "basedOn": null
+  },
+  {
+    "slug": "youtube-thumbnail-lab",
+    "name": "YouTube Thumbnail Lab",
+    "nameZh": "YouTube 缩略图实验室",
+    "category": "image",
+    "outputType": "image",
+    "tier": "pro",
+    "summary": "Three thumbnail concepts from your title (emotion, object, contrast), generated and checked for readability at small size.",
+    "summaryZh": "根据视频标题给出三种缩略图方向（情绪、物件、对比），生成后在小尺寸下检查可读性。",
+    "tags": [
+      "image",
+      "youtube",
+      "thumbnail",
+      "bilibili",
+      "gpt-image"
+    ],
+    "featured": false,
+    "preview": "https://media.skilloop.dev/v1/images/1791263934281_skh-youtube-thumbnail-lab-saas-48-hours.webp",
+    "gallery": [
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/images/1791263934281_skh-youtube-thumbnail-lab-saas-48-hours.webp",
+        "caption": "saas 48 hours"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/images/1791263927910_skh-youtube-thumbnail-lab-seven-ai-video-tools.webp",
+        "caption": "seven ai video tools"
+      }
+    ],
+    "basedOn": null
+  },
+  {
+    "slug": "xhs-ops-card-kit-pro",
+    "name": "Xiaohongshu Ops Card Kit Pro",
+    "nameZh": "小红书运营图卡套装 Pro",
+    "category": "image",
+    "outputType": "image",
+    "tier": "pro",
+    "summary": "End-to-end Chinese Xiaohongshu ops on free baoyu-xhs-images: score a topic (pain/search/visual/risk), write ≤18-char cover hooks, outline a 6–8 card series (cover→pain→tips→compare→CTA), pack head+long-tail hashtags, and self-check with an audit list. Includes beauty / digital-unbox / local-life presets, 20+ CN templates with safe areas, and Skilloop test-render samples (indie SaaS + coffee shop) — not platform screenshots.",
+    "summaryZh": "在免费宝玉 baoyu-xhs-images 引擎之上，跑通中文运营一条龙：选题四维打分（痛点/热度/可图解/合规）→ ≤18 字封面钩子（含备选）→ 6–8 张系列大纲（封面/痛点/干货/对比/CTA）→ 大词+长尾话题包 → 发布前审核自检。附美妆成分党/数码开箱/本地探店垂类预设、20+ 含安全区的中文模板，以及独立 SaaS、社区咖啡店两套 Skilloop 实测渲染样张（标注 test render，非平台截图）。实际出图仍走免费原版与你的生图后端；Pro 不含第三方 API 额度。",
+    "tags": [
+      "image",
+      "xiaohongshu",
+      "ops",
+      "pro",
+      "cn"
+    ],
+    "featured": true,
+    "preview": "https://media.skilloop.dev/v1/originals/originals__xhs-ops-card-kit-pro__preview-hero.webp",
+    "gallery": [
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__xhs-ops-card-kit-pro__preview-hero.webp",
+        "caption": "实测一条龙总览 · 选题→钩子→系列→标签"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__xhs-ops-card-kit-pro__preview-01-score-saas.webp",
+        "caption": "独立 SaaS · 选题打分 16/20"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__xhs-ops-card-kit-pro__preview-02-cover-saas.webp",
+        "caption": "独立 SaaS · 封面钩子 ≤18 字"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__xhs-ops-card-kit-pro__preview-03-series-saas.webp",
+        "caption": "独立 SaaS · 7 张系列大纲"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__xhs-ops-card-kit-pro__preview-04-hashtags-saas.webp",
+        "caption": "独立 SaaS · 大词+长尾标签包"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__xhs-ops-card-kit-pro__preview-05-cover-coffee.webp",
+        "caption": "咖啡店 · 封面钩子（local-life）"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__xhs-ops-card-kit-pro__preview-06-coffee-series.webp",
+        "caption": "咖啡店 · 打分+6 张系列作战卡"
+      }
+    ],
+    "basedOn": "baoyu-xhs-images"
+  },
+  {
+    "slug": "cn-biz-deck-image-pro",
+    "name": "Chinese Business Image Deck Pro",
+    "nameZh": "中文商务图片 Deck Pro",
+    "category": "slides",
+    "outputType": "slides",
+    "tier": "pro",
+    "summary": "Chinese business image decks on free baoyu-slide-deck: fundraising pitch, weekly report, and training layouts with a full outline → speaker script → notes → export QA workflow. Ships CN font stack guidance and business color tokens (no paid fonts bundled). Orchestrates the free upstream; Pro adds layouts and workflows only.",
+    "summaryZh": "在免费宝玉 baoyu-slide-deck 之上做中文商务可读图片页：融资路演、周报述职、培训课件三套版式预设，串起「大纲→讲稿→演讲者备注→导出检查」工作流；附中文字体栈建议与商务配色 token（不捆绑收费字体）。实际出图仍走免费原版与你的生图后端，Pro 只加版式与编排层。",
+    "tags": [
+      "slides",
+      "business",
+      "cn",
+      "pro",
+      "deck"
+    ],
+    "featured": true,
+    "preview": "https://media.skilloop.dev/v1/originals/originals__cn-biz-deck-image-pro__preview-03.webp",
+    "gallery": [
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__cn-biz-deck-image-pro__preview-03.webp",
+        "caption": "融资版式"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__cn-biz-deck-image-pro__preview-01.webp",
+        "caption": "周报版式"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__cn-biz-deck-image-pro__preview-02.webp",
+        "caption": "培训版式"
+      }
+    ],
+    "basedOn": "baoyu-slide-deck"
+  },
+  {
+    "slug": "cn-landing-html-kit-pro",
+    "name": "Chinese Landing HTML Delivery Kit Pro",
+    "nameZh": "中文落地页 HTML 交付包 Pro",
+    "category": "web",
+    "outputType": "web",
+    "tier": "pro",
+    "summary": "Chinese landing-page delivery on free huashu-design: ecommerce PDP, SaaS pricing, and edu enrollment presets, plus a brand-asset worksheet and WeChat/mobile hosting QA. Sample HTML is Skilloop-authored — no 花叔 cartoon IP or upstream demo art. Static HTML delivery only; no production backend.",
+    "summaryZh": "在免费花叔 Design（huashu-design）之上交付中文落地页：电商详情页、SaaS 定价页、教育报名页三套行业预设，附品牌资产填空表与微信内置浏览器/移动端托管验收清单。样例 HTML 为我方自建，不使用花叔卡通形象或上游 Demo 素材。面向静态托管；不含生产级后端或支付。",
+    "tags": [
+      "web",
+      "landing",
+      "cn",
+      "pro",
+      "html"
+    ],
+    "featured": true,
+    "preview": "https://media.skilloop.dev/v1/originals/originals__cn-landing-html-kit-pro__preview-03.webp",
+    "gallery": [
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__cn-landing-html-kit-pro__preview-03.webp",
+        "caption": "电商详情预设"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__cn-landing-html-kit-pro__preview-01.webp",
+        "caption": "SaaS定价样例"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__cn-landing-html-kit-pro__preview-02.webp",
+        "caption": "托管验收"
+      }
+    ],
+    "basedOn": "huashu-design"
+  },
+  {
+    "slug": "cn-publish-humanizer-pro",
+    "name": "Chinese Pre-Publish Humanizer Pro",
+    "nameZh": "中文发布前文体质检 Pro",
+    "category": "dev",
+    "outputType": "docs",
+    "tier": "pro",
+    "summary": "Chinese pre-publish copy QA on free humanizer-zh: WeChat official, Xiaohongshu, ecommerce PDP, and job-JD writing profiles, plus batch folder → diff → sensitive-word report. Does not rewrite the A–E detection kernel and does not promise AI-detector bypass — human review still required for medical/hiring copy.",
+    "summaryZh": "在免费 humanizer-zh 之上做发布前文体质检：公众号、小红书、电商详情、招聘 JD 四套垂直文体配置档，支持批量目录→diff→敏感词报告。不改动 A–E 规则内核，不承诺绕过 AI 检测器；医疗与招聘类仍须人工复核。适合批量清理 AI 草稿的中文编辑团队。",
+    "tags": [
+      "writing",
+      "humanizer",
+      "cn",
+      "pro",
+      "publish"
+    ],
+    "featured": true,
+    "preview": "https://media.skilloop.dev/v1/originals/originals__cn-publish-humanizer-pro__preview-01.webp",
+    "gallery": [
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__cn-publish-humanizer-pro__preview-01.webp",
+        "caption": "四套文体档"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__cn-publish-humanizer-pro__preview-02.webp",
+        "caption": "批量Diff"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__cn-publish-humanizer-pro__preview-03.webp",
+        "caption": "评测集"
+      }
+    ],
+    "basedOn": "humanizer-zh"
+  },
+  {
+    "slug": "cn-launch-short-video-pro",
+    "name": "Chinese Product Launch Short Video Pro",
+    "nameZh": "中文产品发布短视频 Pro",
+    "category": "video",
+    "outputType": "video",
+    "tier": "pro",
+    "summary": "Chinese product-launch shorts on free product-launch-video: hook→benefits→proof→CTA VO spine for 15/30/60s, vertical 9:16 platform presets, and guofeng / digital / beauty caption themes. Apache NOTICE and CHANGES preserved; no HeyGen cloud quota sold. Stacks with other Skilloop video Originals for teaser + launch bundles.",
+    "summaryZh": "在免费 product-launch-video 之上做中文产品发布短片：钩子→卖点→证据→CTA 口播三幕（15/30/60 秒），竖屏 9:16 平台预设，国风/数码/美妆三套原创字幕配色。保留上游 Apache NOTICE 与 CHANGES；不售卖 HeyGen 云端额度。可与站内视频原创组套（片头预告+发布短片）。",
+    "tags": [
+      "video",
+      "launch",
+      "cn",
+      "pro",
+      "hyperframes"
+    ],
+    "featured": true,
+    "preview": "https://media.skilloop.dev/v1/originals/originals__cn-launch-short-video-pro__preview-03.webp",
+    "gallery": [
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__cn-launch-short-video-pro__preview-03.webp",
+        "caption": "竖屏口播结构"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__cn-launch-short-video-pro__preview-01.webp",
+        "caption": "国风字幕预设"
+      },
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/originals/originals__cn-launch-short-video-pro__preview-02.webp",
+        "caption": "渲染验收"
+      }
+    ],
+    "basedOn": "product-launch-video"
+  },
+  {
+    "slug": "inkdoo-article-illustration",
+    "name": "InkDoo Article Illustration",
+    "nameZh": "InkDoo 文章配图",
+    "category": "image",
+    "outputType": "image",
+    "tier": "pro",
+    "summary": "Paste an article, get a planned set of white-background hand-drawn doodles starring one consistent character. Local agent skill (GPT Image, your key) inspired by the InkDoo workflow — not the inkdoo.app hosted credits product.",
+    "summaryZh": "贴一篇文章，规划配图位置并用同一个手绘角色画出一整套白底涂鸦插图。本地 Agent Skill（GPT Image、自备 Key），流程灵感来自 InkDoo；不含 inkdoo.app 托管额度与账单。",
+    "tags": [
+      "image",
+      "illustration",
+      "doodle",
+      "article",
+      "inkdoo",
+      "gpt-image"
+    ],
+    "featured": true,
+    "preview": "https://media.skilloop.dev/v1/images/1791285799874_1791172257328_inkdoo-v2-cover.webp",
+    "gallery": [
+      {
+        "kind": "image",
+        "src": "https://media.skilloop.dev/v1/images/1791285799874_1791172257328_inkdoo-v2-cover.webp",
+        "caption": "InkDoo product cover — doodle style reference"
+      }
+    ],
+    "basedOn": null
+  }
+]
