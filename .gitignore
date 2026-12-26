@@ -6,3 +6,4 @@ __pycache__/
 *.mp4
 renders/
 .DS_Store
+_site/

@@ -1,0 +1,105 @@
+name: Sync README, GitHub Pages & Skilloop Website
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/**'
+      - 'scripts/**'
+      - 'assets/**'
+      - '.github/workflows/sync-readme-and-pages.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: skillhub-sync-and-pages
+  cancel-in-progress: false
+
+jobs:
+  sync-readme:
+    name: 1. Sync README & README_zh
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Generate README.md and README_zh.md from data/
+        run: node scripts/sync-readme.mjs
+
+      - name: Commit and push README updates if changed
+        run: |
+          if git diff --quiet README.md README_zh.md; then
+            echo "README files are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md README_zh.md
+          git commit -m "docs: sync README catalog from data/skills.json [skip ci]"
+          git push origin HEAD:main
+
+  deploy-pages:
+    name: 2. Build & Deploy GitHub Pages
+    needs: sync-readme
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Build static Pages catalog
+        run: node scripts/build-pages.mjs
+
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+
+  dispatch-website:
+    name: 3. Trigger Sync to xianyu110/skills-hub
+    needs: deploy-pages
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger repository_dispatch on xianyu110/skills-hub
+        env:
+          SYNC_TOKEN: ${{ secrets.SKILLS_HUB_SYNC_TOKEN }}
+        run: |
+          if [ -z "$SYNC_TOKEN" ]; then
+            echo "::notice::SKILLS_HUB_SYNC_TOKEN secret is not configured yet — skipping cross-repo dispatch to xianyu110/skills-hub. Add a fine-grained PAT with Contents (Read & Write) on xianyu110/skills-hub as SKILLS_HUB_SYNC_TOKEN to enable automatic website sync."
+            exit 0
+          fi
+          curl -fsSL -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer $SYNC_TOKEN" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            https://api.github.com/repos/xianyu110/skills-hub/dispatches \
+            -d "{\"event_type\":\"skillhub-sync\",\"client_payload\":{\"source\":\"xianyu110/skillhub\",\"sha\":\"${{ github.sha }}\"}}"
+          echo "Dispatched skillhub-sync event to xianyu110/skills-hub."
